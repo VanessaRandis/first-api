@@ -1,0 +1,258 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\vanes\\source\\repos\\Teste\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|c:\\users\\vanes\\source\\repos\\teste\\readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}",
+      "RelativeMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|solutionrelative:readme.md||{EFC0BB08-EA7D-40C6-A696-C870411A895B}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|c:\\users\\vanes\\source\\repos\\teste\\controllers\\myfirstapibasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|solutionrelative:controllers\\myfirstapibasecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|c:\\users\\vanes\\source\\repos\\teste\\controllers\\devicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|solutionrelative:controllers\\devicecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|c:\\users\\vanes\\source\\repos\\teste\\controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|solutionrelative:controllers\\usercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|c:\\users\\vanes\\source\\repos\\teste\\entities\\device.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|solutionrelative:entities\\device.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|c:\\users\\vanes\\source\\repos\\teste\\entities\\laptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|solutionrelative:entities\\laptop.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|c:\\users\\vanes\\source\\repos\\teste\\entities\\smartphone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|solutionrelative:entities\\smartphone.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|c:\\users\\vanes\\source\\repos\\teste\\teste.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|solutionrelative:teste.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|c:\\users\\vanes\\source\\repos\\teste\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|solutionrelative:user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|c:\\users\\vanes\\source\\repos\\teste\\communication\\requests\\requestchangepasswordjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|solutionrelative:communication\\requests\\requestchangepasswordjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|c:\\users\\vanes\\source\\repos\\teste\\communication\\requests\\requestupdateuserprofilejson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|solutionrelative:communication\\requests\\requestupdateuserprofilejson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|c:\\users\\vanes\\source\\repos\\teste\\communication\\requests\\requestregisteruserjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|solutionrelative:communication\\requests\\requestregisteruserjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|c:\\users\\vanes\\source\\repos\\teste\\communication\\responses\\responseregisteruserjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|solutionrelative:communication\\responses\\responseregisteruserjson.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|c:\\users\\vanes\\source\\repos\\teste\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{D8BBF2A9-4908-2C29-3EEB-D1B6D5828D93}|Teste.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 337,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "README.md",
+              "DocumentMoniker": "C:\\Users\\vanes\\source\\repos\\Teste\\README.md",
+              "RelativeDocumentMoniker": "README.md",
+              "ToolTip": "C:\\Users\\vanes\\source\\repos\\Teste\\README.md",
+              "RelativeToolTip": "README.md",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001818|",
+              "WhenOpened": "2026-04-13T11:52:44.051Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Smartphone.cs",
+              "DocumentMoniker": "C:\\Users\\vanes\\source\\repos\\Teste\\Entities\\Smartphone.cs",
+              "RelativeDocumentMoniker": "Entities\\Smartphone.cs",
+              "ToolTip": "C:\\Users\\vanes\\source\\repos\\Teste\\Entities\\Smartphone.cs",
+              "RelativeToolTip": "Entities\\Smartphone.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T09:39:50.965Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Laptop.cs",
+              "DocumentMoniker": "C:\\Users\\vanes\\source\\repos\\Teste\\Entities\\Laptop.cs",
+              "RelativeDocumentMoniker": "Entities\\Laptop.cs",
+              "ToolTip": "C:\\Users\\vanes\\source\\repos\\Teste\\Entities\\Laptop.cs",
+              "RelativeToolTip": "Entities\\Laptop.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T09:36:28.643Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Device.cs",
+              "DocumentMoniker": "C:\\Users\\vanes\\source\\repos\\Teste\\Entities\\Device.cs",
+              "RelativeDocumentMoniker": "Entities\\Device.cs",
+              "ToolTip": "C:\\Users\\vanes\\source\\repos\\Teste\\Entities\\Device.cs",
+              "RelativeToolTip": "Entities\\Device.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T09:35:30.915Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Teste",
+              "DocumentMoniker": "C:\\Users\\vanes\\source\\repos\\Teste\\Teste.csproj",
+              "RelativeDocumentMoniker": "Teste.csproj",
+              "ToolTip": "C:\\Users\\vanes\\source\\repos\\Teste\\Teste.csproj",
+              "RelativeToolTip": "Teste.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2026-04-13T09:34:57.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "MyFirstApiBaseController.cs",
+              "DocumentMoniker": "C:\\Users\\vanes\\source\\repos\\Teste\\Controllers\\MyFirstApiBaseController.cs",
+              "RelativeDocumentMoniker": "Controllers\\MyFirstApiBaseController.cs",
+              "ToolTip": "C:\\Users\\vanes\\source\\repos\\Teste\\Controllers\\MyFirstApiBaseController.cs",
+              "RelativeToolTip": "Controllers\\MyFirstApiBaseController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T09:14:49.048Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "DeviceController.cs",
+              "DocumentMoniker": "C:\\Users\\vanes\\source\\repos\\Teste\\Controllers\\DeviceController.cs",
+              "RelativeDocumentMoniker": "Controllers\\DeviceController.cs",
+              "ToolTip": "C:\\Users\\vanes\\source\\repos\\Teste\\Controllers\\DeviceController.cs",
+              "RelativeToolTip": "Controllers\\DeviceController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T09:09:15.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RequestChangePasswordJson.cs",
+              "DocumentMoniker": "C:\\Users\\vanes\\source\\repos\\Teste\\Communication\\Requests\\RequestChangePasswordJson.cs",
+              "RelativeDocumentMoniker": "Communication\\Requests\\RequestChangePasswordJson.cs",
+              "ToolTip": "C:\\Users\\vanes\\source\\repos\\Teste\\Communication\\Requests\\RequestChangePasswordJson.cs",
+              "RelativeToolTip": "Communication\\Requests\\RequestChangePasswordJson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-13T08:45:30.468Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "RequestUpdateUserProfileJson.cs",
+              "DocumentMoniker": "C:\\Users\\vanes\\source\\repos\\Teste\\Communication\\Requests\\RequestUpdateUserProfileJson.cs",
+              "RelativeDocumentMoniker": "Communication\\Requests\\RequestUpdateUserProfileJson.cs",
+              "ToolTip": "C:\\Users\\vanes\\source\\repos\\Teste\\Communication\\Requests\\RequestUpdateUserProfileJson.cs",
+              "RelativeToolTip": "Communication\\Requests\\RequestUpdateUserProfileJson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T09:17:59.85Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ResponseRegisterUserJson.cs",
+              "DocumentMoniker": "C:\\Users\\vanes\\source\\repos\\Teste\\Communication\\Responses\\ResponseRegisterUserJson.cs",
+              "RelativeDocumentMoniker": "Communication\\Responses\\ResponseRegisterUserJson.cs",
+              "ToolTip": "C:\\Users\\vanes\\source\\repos\\Teste\\Communication\\Responses\\ResponseRegisterUserJson.cs",
+              "RelativeToolTip": "Communication\\Responses\\ResponseRegisterUserJson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T08:46:28.379Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "RequestRegisterUserJson.cs",
+              "DocumentMoniker": "C:\\Users\\vanes\\source\\repos\\Teste\\Communication\\Requests\\RequestRegisterUserJson.cs",
+              "RelativeDocumentMoniker": "Communication\\Requests\\RequestRegisterUserJson.cs",
+              "ToolTip": "C:\\Users\\vanes\\source\\repos\\Teste\\Communication\\Requests\\RequestRegisterUserJson.cs",
+              "RelativeToolTip": "Communication\\Requests\\RequestRegisterUserJson.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-12T08:24:42.48Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\vanes\\source\\repos\\Teste\\User.cs",
+              "RelativeDocumentMoniker": "User.cs",
+              "ToolTip": "C:\\Users\\vanes\\source\\repos\\Teste\\User.cs",
+              "RelativeToolTip": "User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAYAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T12:05:49.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\vanes\\source\\repos\\Teste\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\vanes\\source\\repos\\Teste\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T11:45:58.312Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UserController.cs",
+              "DocumentMoniker": "C:\\Users\\vanes\\source\\repos\\Teste\\Controllers\\UserController.cs",
+              "RelativeDocumentMoniker": "Controllers\\UserController.cs",
+              "ToolTip": "C:\\Users\\vanes\\source\\repos\\Teste\\Controllers\\UserController.cs",
+              "RelativeToolTip": "Controllers\\UserController.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAADYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-04-11T11:27:36.623Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
